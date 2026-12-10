@@ -11,6 +11,6 @@ def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|
     if(y!=p):
         return -1
     
-    return np.dot(a,b)
+    return np.dot(a,b).tolist()
 
     pass
